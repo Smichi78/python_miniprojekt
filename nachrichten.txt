@@ -1,0 +1,5 @@
+/opt/homebrew/bin/python3 /Users/michaelstock/python_miniprojekt/nachrichten_system/empfaenger.py
+Hallo Welt die ist großartig!
+/opt/homebrew/bin/python3 /Users/michaelstock/python_miniprojekt/nachrichten_system/empfaenger.py
+/opt/homebrew/bin/python3 /Users/michaelstock/python_miniprojekt/nachrichten_system/sender.py
+Was ist denn hier los?/opt/homebrew/bin/python3 /Users/michaelstock/python_miniprojekt/nachrichten_system/sender.py
